@@ -1,0 +1,9 @@
+name: sh-xxk7abfe6c
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# bf25-e9c4
