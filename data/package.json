@@ -1,0 +1,15 @@
+{
+  "build": "xxk7-abfe6c",
+  "stack": [
+    "ruby",
+    "typescript",
+    "javascript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 334,
+  "rev": "rgkg-dbc2"
+}
