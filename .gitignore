@@ -1,0 +1,6 @@
+# xxk7-abfe6c
+coverage/
+*.log
+node_modules/
+.bundle/
+# hbzy-cf65
